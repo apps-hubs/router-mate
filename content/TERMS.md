@@ -2,13 +2,13 @@
 
 **Last updated: 8 December 2026**
 
-> **In short:** Router Mate is a tool for managing your own router. Try Premium with the 2-day free trial first to make sure it works with your router, and cancel in Google Play before the trial ends if it doesn't. You are responsible for the changes you make to your router.
+> **In short:** Router Mate is a tool for managing your own router. Try Premium with the 3-day free trial first to make sure it works with your router, and cancel in Google Play before the trial ends if it doesn't. You are responsible for the changes you make to your router.
 
 ## ✅ Try it with your router first
 
 Routers differ, even within the same series, and some advanced features may not work on every model or firmware version.
 
-- **Use the 2-day free trial** to check that the Premium tools you need work with **your** router before you pay.
+- **Use the 3-day free trial** to check that the Premium tools you need work with **your** router before you pay.
 - If something you need doesn't work, **cancel before the trial ends** in **Google Play › Payments & subscriptions › Subscriptions**, and you won't be charged.
 - You can also try the app without a router: press and hold **Connect** on the login screen to open a demo with sample data.
 
